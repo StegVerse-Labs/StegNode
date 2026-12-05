@@ -1,0 +1,8 @@
+{
+ "instance": "StegNode generated from the node transition table alone (GEN 05)",
+ "table_digest": "sha256:c96bb790ad7cef1f81ea005d5ec780808991a0265503dcccbf4ef0faf4d7a5ca",
+ "members": {
+  "node.py": "ba71e06e5e1bc71dfbc7753d83abb838f632624690ad3fbfc696d7d9ffb98f46",
+  "table_used.json": "ee69d21616def9f99cb73117c703dd21f1db77c9df4f0130ce716867cba8502d"
+ }
+}
