@@ -1,0 +1,7 @@
+{
+ "node": "SV-NODE-92fdab5416365c943679ef3f8d0123fa",
+ "label": "StegVerse ecosystem node",
+ "capabilities": ["KnowledgeVault"],
+ "basis": "KnowledgeVault from the KV_ATTACHMENT entry in the node's own chain (segment 1).",
+ "labeled_by": "SV-NODE-9fdb116d9520079e71a7f82b"
+}

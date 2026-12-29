@@ -1,0 +1,7 @@
+{
+ "node": "SV-NODE-9fdb116d9520079e71a7f82b",
+ "label": "the mature reference node (Rigel's device)",
+ "capabilities": ["KnowledgeVault", "StegMessage"],
+ "basis": "KnowledgeVault from the node's own receipts (KnowledgeVault section, receipts 2 and 6-9); StegMessage per the StegNode issue #3 determination of record, 2026-12-29.",
+ "labeled_by": "the node's owner"
+}
