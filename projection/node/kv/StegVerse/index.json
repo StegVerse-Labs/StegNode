@@ -1,0 +1,8 @@
+{
+ "attached_to": "SV-NODE-92fdab5416365c943679ef3f8d0123fa",
+ "attachment_entry": "76710e3b0f95975b0a67923b7fc13ec172ea71724c7baa8c743620368f137dfe",
+ "coordination_folder_id": "1BACg5Z-uy1PgqPqAGoqwGrycPTtmsotQ",
+ "custody": "Ecosystem KV (the KV holds the record; this projection is its public face)",
+ "kv_id": "StegVerse",
+ "state": "ATTACHED"
+}
