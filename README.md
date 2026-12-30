@@ -29,6 +29,19 @@ Nothing about the node is minted at runtime.
   Expected: PRODUCTION INSTANCE: CONFORMANT.
 - `instance/` - the production run's record: the generated program, its
   manifest, and its chain.
+- `projection/` - the filed projection records the stegverse.me
+  derivation reads: each node's chain and determination, and the
+  ecosystem KV attachment.
+- `faces/stegmessage/` - the StegMessage face as a standalone package
+  (manifest-bound inventory, its own review entry), carried in-repo
+  as the offload program's Leg 9/B3 build.
+- `faces/docket/` - the Sandbox docket face: the fold and the chamber
+  chain record it derives from, so any install serves the docket by
+  derivation instead of from a resident host.
+- `install/` - the StegNode participation install: the generator,
+  serving program, units and clean-room verifier that carry the
+  StegMessage face, the docket face and KV projection reads onto any
+  surface, with no dependency on the coordinator VM.
 
 ## Reproduce
 
@@ -36,6 +49,7 @@ Nothing about the node is minted at runtime.
 python3 check_table_gen05.py table/TRANSITION__TABLE__GEN05.json
 python3 run_production.py
 python3 verify_instance.py
+python3 install/verify_install.py
 ```
 
 Standard library only, no network. A clean re-run regenerates the instance
