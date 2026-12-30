@@ -1,5 +1,5 @@
 {
- "entries": 404,
+ "entries": 405,
  "export_rule": "side == 'assistant' and kind in {matter_opened, position_filed, determination}; entries verbatim, chain order",
  "form": "stegnode-docket-record-1",
  "segments": [
@@ -112,10 +112,10 @@
    "sha256": "04d33fc6ed34ae02397984cf0c15aac9857e0d65a1fcb624fb581328e976226c"
   },
   {
-   "bytes": 64301,
-   "entries": 9,
+   "bytes": 64704,
+   "entries": 10,
    "file": "segment-0019.jsonl",
-   "sha256": "3c398da6ff2bb06d71a0992a7796c74497f25170d403788ad7ad6fb390e51e1e"
+   "sha256": "ae153e17e065ab787053cc5dfd3f6c9b1d6ed94eed2054fe063337b02960b46a"
   }
  ],
  "seqs": [
@@ -522,13 +522,14 @@
   1305,
   1308,
   1311,
-  1314
+  1314,
+  1320
  ],
  "source": {
   "chain": "knowledge-chamber Sandbox chamber chain (kv_assistant_chain.jsonl)",
-  "entries": 1319,
-  "head_hash": "eb30b73d030883521ff8b114aae0cb4bebf5196f6d2adad8d89a7748d0b0b8ea",
-  "head_seq": 1319,
+  "entries": 1322,
+  "head_hash": "19854580c5afadd0f596dc7843b2ccdfb8fd5989b84e6e3ba251a1aef3996427",
+  "head_seq": 1322,
   "kv_id": "Sandbox"
  }
 }
