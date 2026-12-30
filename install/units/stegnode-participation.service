@@ -1,0 +1,8 @@
+[Unit]
+Description=StegNode participation install — StegMessage face, Sandbox docket face, KV projection reads. DEMAND-INSTANTIATED: started by stegnode-participation.socket when an act arrives; dismisses itself after an idle interval. Every face is derived at access from the filed record in the install; dismissal loses nothing.
+Requires=stegnode-participation.socket
+After=stegnode-participation.socket
+
+[Service]
+ExecStart=__PYTHON__ __INSTALL_DIR__/serve.py --idle-exit 120
+WorkingDirectory=__INSTALL_DIR__

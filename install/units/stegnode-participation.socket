@@ -1,0 +1,9 @@
+[Unit]
+Description=StegNode participation install — demand instantiation socket (port 8833)
+
+[Socket]
+ListenStream=8833
+Accept=no
+
+[Install]
+WantedBy=sockets.target
